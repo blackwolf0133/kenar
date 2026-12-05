@@ -1,0 +1,28 @@
+{
+ "apk": {
+  "versionCode": 3,
+  "versionName": "1.2.0",
+  "url": "https://raw.githubusercontent.com/blackwolf0133/kenar/main/update/Kenar-1.2.0.apk",
+  "sha256": "3c637b191f16cda570ba2fbc054adbc37f574e3dde4c6c111ad30d7c6b1ad004",
+  "size": 1225455,
+  "notes": [
+   "Uygulama içinden güncelleme: yenilikler artık kendiliğinden gelir",
+   "Doğal Türkçe sesler, ses seçici ve takılmadan akan sesli okuma",
+   "Kısaltmalar ve bölüm numaraları doğru okunur"
+  ],
+  "date": "2026-12-06"
+ },
+ "web": {
+  "build": 2026120601,
+  "minNative": 3,
+  "url": "https://raw.githubusercontent.com/blackwolf0133/kenar/main/update/web-2026120601.zip",
+  "sha256": "59dcfbaae61fa74892d1e52a470cc56a3c7d70020e77caceb429097b7b133eed",
+  "size": 47082,
+  "notes": [
+   "Uygulama içinden güncelleme: yenilikler artık kendiliğinden gelir",
+   "Doğal Türkçe sesler, ses seçici ve takılmadan akan sesli okuma",
+   "Kısaltmalar ve bölüm numaraları doğru okunur"
+  ],
+  "date": "2026-12-06"
+ }
+}
